@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>Game Template</title>
+        <meta name="description" content="Game page template">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="/Styles/variables.css">
+        <link rel="stylesheet" href="/Styles/media.css">
+        <link rel="stylesheet" href="/Styles/footer.css">
+        <link rel="stylesheet" href="Template-style.css">
+    </head>
+    <body>
+        <main>
+            <div class="game-block">
+                <div class="game-block_author-info">
+                    <div class="author-avatar">
+                        <img src="Logo.jpg" alt="Аватар автора">
+                    </div>
+                    <div class="author-name">
+                        <h3>Capcom</h3>
+                    </div>
+                </div>
+                <div class="game-block_window">
+                    <iframe src="https://www.retrogames.cc/embed/41501-resident-evil-3.html" 
+                    width="800" 
+                    height="550" 
+                    frameborder="no" 
+                    allowfullscreen="true" 
+                    webkitallowfullscreen="true" 
+                    mozallowfullscreen="true" 
+                    scrolling="no">
+                    </iframe>
+                    <button id="fullscreen-button">
+                        <img src="fullscreen.png" alt="Развернуть на весь экран">
+                    </button>
+                </div>
+                <div class="game-block_information">
+                    <div class="game-block_description">
+                        <p>"Resident Evil 3: Nemesis – это захватывающий survival horror, который перенесет вас в охваченный хаосом Раккун-Сити. 
+                            Вы играете за Джилл Валентайн, оперативника S.T.A.R.S., которая пытается выжить в этом аду. 
+                            Город кишит зомби и мутировавшими монстрами, но самая большая угроза – Немезис, 
+                            неумолимый биоорганический тиран, преследующий Джилл на каждом шагу. Боритесь за свою жизнь, решайте головоломки, 
+                            находите ресурсы и используйте оружие, чтобы сбежать из обреченного города. 
+                            Resident Evil 3 – это напряженный, динамичный и пугающий опыт, который не оставит вас равнодушным."
+                        </p>
+
+                        <button id="show-info-button">Информация</button>
+                        <div id="info-container" class="info-container hidden">
+                            <h3>Информация об игре</h3>
+                            <p><span>Updated:</span> 5 days ago</p>
+                            <p><span>Published:</span> 5 days ago</p>
+                            <p><span>Status:</span> Released</p>
+                            <p><span>Platforms:</span> HTML5, Windows</p>
+                            <p><span>Rating:</span> Rated 4.8 out of 5 stars (4 total ratings)</p>
+                            <p><span>Author:</span> Bandai Namco</p>
+                            <p><span>Genre:</span> Fighting, Retro</p>
+                            <p><span>Tags:</span> Old, Fighting, Tekken, ps1games</p>
+                        </div>
+                        <div class="game-block_downloadeble-files">
+                            <h4>Доступные файлы:</h4>
+                            <div class="file-item">
+                                <a href="file1.zip" download>Скачать файл 1</a>
+                                <span>50 MB</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="game-screenshots">
+                        <img src="1.jpg" alt="Скриншот 1" class="screenshot">
+                        <img src="2.jpg" alt="Скриншот 2" class="screenshot">
+                        <img src="3.jpg" alt="Скриншот 3" class="screenshot">
+                        <img src="4.jpg" alt="Скриншот 4" class="screenshot">
+                   </div>
+                </div>
+            </div>
+            <div class="comment-section">
+                <h3>Комментарии</h3>
+                <div id="comments-container">
+                    <!-- Здесь будут отображаться комментарии -->
+                </div>
+                <div class="add-comment">
+                    <textarea id="new-comment-text" placeholder="Напишите комментарий..."></textarea>
+                    <button id="add-comment-button">Добавить комментарий</button>
+                </div>
+            </div>
+        </main>
+        <script src="popupInfo.js"></script>
+        <script src="comment.js"></script>
+    </body>
+</html>

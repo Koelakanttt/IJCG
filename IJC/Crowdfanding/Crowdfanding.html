@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>IJCGames-Краудфандинг</title>
+    <meta name="description" content="краудфандинг">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+      <!-- Сброс стилей -->
+    <link rel="stylesheet" href="Styles/reset.css">
+    
+    <link rel="stylesheet" href="Styles/variables.css">
+    <link rel="stylesheet" href="Styles/header.css">
+    <link rel="stylesheet" href="Styles/main.css">
+    <link rel="stylesheet" href="Styles/media.css">
+    <link rel="stylesheet" href="Styles/footer.css">
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <img src="logo.png" alt="Логотип">
+        <span>IJCGames</span>
+    </div>
+  
+      <nav class="main-nav">
+        <ul>
+          <li><a href="">Игры</a></li>
+          <li><a href="">Джемы</a></li>
+          <li><a href="">Краудфандинг</a></li>
+          <li><a href="">Форум</a></li>
+        </ul>
+      </nav>
+  
+      <nav class="utility-nav">
+        <div class="search-bar">
+          <form action="/search" method="get">
+            <input type="text" name="q" placeholder="Поиск...">
+            <button type="submit"><img src="srch_btn.png" alt=""></button>
+          </form>
+        </div>
+      </nav>
+      
+      
+      <div id="publish-btn">
+        <button>Опубликовать игру</button>
+      </div>
+      <nav class="avatar-utility">
+        <div id="avatar" class="avatar">
+            <img id="avatarImage" src="ava_vrem.png" alt="Аватар пользователя">
+        </div>
+        <div id="popup" class="popup hidden">
+            <div id="unauthenticated" class="popup-content">
+                <div class="button-group">
+                    <button id="loginButton" class="button">Войти</button>
+                    <button id="registerButton" class="button">Регистрация</button>
+                </div>
+            </div>
+            <div id="authenticated" class="popup-content hidden">
+                <h3>Настройки профиля</h3>
+                <div class="button-group">
+                  <button id="profileSettingsButton" class="button">Настройки</button>
+                  <button id="logoutButton" class="button">Выйти</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+  </header>
+
+    <footer>
+      <div class="footer-content">
+        <div class="footer-logo">
+          <img src="logo.png" alt="Логотип IJCGames">
+          <span>IJCGames</span>
+        </div>
+    
+        <div class="footer-nav">
+          <ul>
+            <li><a href="#">О нас</a></li>
+            <li><a href="#">Контакты</a></li>
+            <li><a href="#">Политика конфиденциальности</a></li>
+            <li><a href="#">Условия использования</a></li>
+          </ul>
+        </div>
+    
+        <div class="footer-socials">
+          <a href="https://vk.com/gakkari" target="_blank">
+            <img src="SocialLogos/vk.png" alt="vk">
+          </a>
+          <a href="https://t.me/+BIrWvjpcN_pkMDhi" target="_blank">
+            <img src="SocialLogos/telegram.png" alt="tg">
+          </a>
+        </div>
+      </div>
+    
+      <div class="footer-bottom">
+        <p>&copy; 2024 IJCGames. Все права защищены.</p>
+      </div>
+    </footer>
+    <script src="scripts/avatar-click.js"></script>
+    <script src="scripts/game-blocks.js"></script>
+    <script src="scripts/header-add.js"></script>
+  </body>
+</html>

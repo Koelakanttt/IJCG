@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>IJCGames - Джемы</title>
+    <meta name="description" content="Игровые джемы и конкурсы">
+
+    <script src="../template.js"></script>
+
+
+    <script src="calendar.js" defer></script>
+
+    <script src="../scripts/account/modalAuth.js"></script>
+
+    <link rel="stylesheet" href="../Styles/variables.css">
+    <link rel="stylesheet" href="../Styles/header.css">
+    <link rel="stylesheet" href="Jams.css">
+    <link rel="stylesheet" href="../Styles/footer.css">
+    <link rel="stylesheet" href="../Styles/SigInAccount.css">
+</head>
+<body>
+    <header id="header"></header>
+
+    <main>
+        <section class="gems-section">
+            <h1>Игровые Джемы</h1>
+            <div class="gems-container">
+              <a href="jam1-details.html" class="gem-card" style="--image-url: url('pixel_adventure.jpg');">
+                  <div class="gem-info">
+                      <h2>Джем 1</h2>
+                      <p>Тема: Пиксельное приключение</p>
+                      <p>Дата окончания: 25 декабря 2024</p>
+                  </div>
+                  <div class="progress-bar">
+                      <div class="progress" style="width: 75%;"></div>
+                  </div>
+              </a>
+              <a href="jam2-details.html" class="gem-card" style="--image-url: url('cosmo_jam.jpg');">
+                  <div class="gem-info">
+                      <h2>Джем 2</h2>
+                      <p>Тема: Космические битвы</p>
+                      <p>Дата окончания: 1 января 2025</p>
+                  </div>
+                  <div class="progress-bar">
+                      <div class="progress" style="width: 40%;"></div>
+                  </div>
+              </a>
+          </div>
+        </section>
+
+        <section class="calendar-section">
+            <h2>Календарь прошедших Джемов</h2>
+            <div class="select-section">
+                <label for="year">Выберите год:</label>
+                <select id="year">
+                </select>
+
+                <label for="month">Выберите месяц:</label>
+                <select id="month">
+                    <option value="1">Январь</option>
+                    <option value="2">Февраль</option>
+                    <option value="3">Март</option>
+                    <option value="4">Апрель</option>
+                    <option value="5">Май</option>
+                    <option value="6">Июнь</option>
+                    <option value="7">Июль</option>
+                    <option value="8">Август</option>
+                    <option value="9">Сентябрь</option>
+                    <option value="10">Октябрь</option>
+                    <option value="11">Ноябрь</option>
+                    <option value="12">Декабрь</option>
+                </select>
+            </div>
+
+            <div id="gems-list" class="gems-container">
+
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer"></footer>
+
+    <script>
+      const pathToRoot = "../";
+
+      document.addEventListener("DOMContentLoaded", () => {
+          loadHeader(pathToRoot);
+          loadFooter(pathToRoot);
+          loadModal();
+      });
+    </script>
+    <script src="../scripts/account/modalAuth.js"></script>
+</body>
+</html>

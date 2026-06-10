@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Mono:wght@400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fira+Mono:wght@400;500;700&family=Dela+Gothic+One&family=Space+Mono:wght@400;700&display=swap');
+
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+:root {
+  --primary-green: rgba(168, 202, 88, 1);
+  --font-DelaGothicOne: 'Dela Gothic One', cursive; 
+  --font-SpaceMono: 'Space Mono', monospace; 
+  --font-FiraMono: "Fira Mono", monospace;
+}
+
+
+body {
+  font-family: 'Fira Mono', monospace;
+}

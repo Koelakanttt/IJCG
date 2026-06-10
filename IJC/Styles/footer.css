@@ -1,0 +1,62 @@
+footer {
+    background-color: #1a1a1a; /* Темный фон */
+    color: #ffffff; /* Белый текст */
+    padding: 20px;
+    font-size: 14px;
+  }
+  
+  .footer-content {
+    display: flex;
+    justify-content: space-between; /* Равномерное распределение элементов */
+    align-items: center;
+    flex-wrap: wrap; /* Чтобы элементы не вылазили за пределы экрана */
+    gap: 15px;
+  }
+  
+  .footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .footer-logo img {
+    width: 40px;
+    height: auto;
+  }
+  
+  .footer-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .footer-nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .footer-nav ul li a:hover {
+    text-decoration: underline;
+  }
+  
+  .footer-socials a {
+    margin: 0 5px;
+  }
+  
+  .footer-socials img {
+    width: 24px;
+    height: auto;
+  }
+  
+  .footer-bottom {
+    text-align: center;
+    margin-top: 15px;
+    border-top: 1px solid #333;
+    padding-top: 10px;
+    font-size: 12px;
+    color: #bbbbbb;
+  }
+  

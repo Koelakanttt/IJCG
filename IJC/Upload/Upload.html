@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Создать проект</title>
+
+    <link rel="stylesheet" href="../Styles/reset.css">
+    <link rel="stylesheet" href="../Styles/variables.css">
+    <link rel="stylesheet" href="../Styles/header.css">
+    <link rel="stylesheet" href="../Styles/media.css">
+    <link rel="stylesheet" href="../Styles/footer.css">
+    <link rel="stylesheet" href="../Styles/SigInAccount.css">
+
+    <link rel="stylesheet" href="Upload-styles.css">
+
+    <script src="../template.js"></script>
+
+</head>
+<body>
+
+    <header id="header"></header>
+
+    <div class="form-container">
+        <h1>Создать проект</h1>
+
+        <form id="projectUploadForm">
+            <div class="form-group">
+                <label for="projectTitle">Название проекта:</label>
+                <input type="text" id="projectTitle" name="projectTitle" required>
+            </div>
+
+            <div class="form-group">
+                <label for="projectDescription">Описание проекта:</label>
+                <textarea id="projectDescription" name="projectDescription" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="projectFiles">Файл(ы) проекта (документация, прототипы, иллюстрации и т.д.):</label>
+                <input type="file" id="projectFiles" name="projectFiles" multiple>
+            </div>
+
+            <div class="form-group">
+                <label>Направление проекта:</label>
+                <div class="project-directions-container">
+                    <div class="direction-button" data-direction="Education">Образование</div>
+                    <div class="direction-button" data-direction="Games">Игры</div>
+                    <div class="direction-button" data-direction="Documentary">Документалистика</div>
+                    <div class="direction-button" data-direction="Podcasts">Подкасты</div>
+                    <div class="direction-button" data-direction="Technologies">Технологии</div>
+                    <div class="direction-button" data-direction="Engineering">Инженерия</div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Теги проекта:</label>
+                <div class="tags-container">
+                    <span class="tag">Исследование</span>
+                    <span class="tag">Открытый исходный код</span>
+                    <span class="tag">Краудфандинг</span>
+                    <span class="tag">Образовательный контент</span>
+                    <span class="tag">Для сообщества</span>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <button type="submit" class="submit-button">Создать проект</button>
+            </div>
+        </form>
+    </div>
+
+    <footer id="footer"></footer>
+
+    <script src="../scripts/account/modalAuth.js"></script>
+
+    <script>
+        document.getElementById("projectUploadForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+            alert("Заявка на создание проекта отправлена!");
+        });
+    </script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const directionButtons = document.querySelectorAll('.direction-button');
+            const hiddenDirectionInput = document.createElement('input');
+            hiddenDirectionInput.type = 'hidden';
+            hiddenDirectionInput.name = 'projectDirection';
+
+            const form = document.getElementById('projectUploadForm');
+            if (form) {
+                form.appendChild(hiddenDirectionInput);
+            }
+
+            directionButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    const selectedDirection = button.getAttribute('data-direction');
+
+                    directionButtons.forEach(btn => btn.classList.remove('selected'));
+                    button.classList.add('selected');
+                    hiddenDirectionInput.value = selectedDirection;
+
+                });
+            });
+
+        });
+    </script>
+
+
+    <script>
+      const pathToRoot = "../";
+
+      document.addEventListener("DOMContentLoaded", () => {
+          loadHeader(pathToRoot);
+          loadFooter(pathToRoot);
+          loadModal();
+      });
+    </script>
+
+    <script src="../scripts/account/modalAuth.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,194 @@
+/* --- Обновленные стили для страницы Инженерных проектов --- */
+
+/* Стили для Hero секции и шестерёнок ПОЛНОСТЬЮ УДАЛЕНЫ */
+
+/* Секция с проектами */
+.projects-section {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Заголовок теперь главный, сделаем его побольше */
+.projects-section h1 {
+    font-size: 2.5em; /* Был h2 */
+    text-align: center;
+    margin-bottom: 40px;
+    text-decoration: underline;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 7px;
+}
+
+/* Фильтры (без изменений) */
+.project-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 40px;
+}
+.filter-btn {
+    padding: 8px 20px;
+    font-family: 'Fira Mono', monospace;
+    font-weight: 700;
+    border: 3px solid #000;
+    background-color: #fff;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.filter-btn:hover {
+    background-color: #f0f0f0;
+}
+.filter-btn.active {
+    background-color: var(--primary-green);
+    color: #000;
+}
+
+/* Сетка проектов (без изменений) */
+.projects-grid-eng {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.project-card-eng {
+    border: 3px solid #000;
+    box-shadow: 6px 6px 0 #000;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    transition: all 0.2s ease;
+}
+.project-card-eng:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 9px 9px 0 #000;
+}
+
+.project-card-eng img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-bottom: 3px solid #000;
+}
+
+.project-card-eng .card-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.project-card-eng h4 {
+    font-size: 1.2em;
+    margin: 0 0 10px;
+}
+.project-card-eng .card-desc {
+    font-size: 0.9em;
+    color: #555;
+    flex-grow: 1;
+    margin-bottom: 20px;
+}
+.project-card-eng .progress {
+    background: #e0e0e0;
+    border-radius: 6px;
+    height: 10px;
+    overflow: hidden;
+    margin-bottom: 5px;
+}
+
+/* ДОБАВЛЕНО: Плавный переход для анимации и цвет */
+.project-card-eng .progress-bar {
+    background: var(--primary-green);
+    height: 100%;
+    transition: width 1.5s cubic-bezier(0.25, 1, 0.5, 1); /* Плавная анимация */
+}
+
+.project-card-eng .card-progress-text {
+    font-size: 0.8em;
+    color: #333;
+    margin-bottom: 20px;
+}
+.project-card-eng .button_card {
+    align-self: flex-end;
+    position: static;
+    transform: none;
+    box-shadow: 3px 3px 0 #000;
+}
+
+/* --- Стили для темной темы и адаптивности --- */
+
+body.dark-theme .filter-btn {
+    background-color: #333;
+    color: var(--light-text);
+    border-color: #555;
+}
+body.dark-theme .filter-btn.active {
+    background-color: var(--primary-green);
+    color: #000;
+    border-color: #000;
+}
+body.dark-theme .project-card-eng {
+    background: #2c2c2c;
+    border-color: #000;
+    box-shadow: 6px 6px 0 #000;
+}
+body.dark-theme .project-card-eng img {
+    border-bottom-color: #000;
+}
+body.dark-theme .project-card-eng h4 { color: #fff; }
+body.dark-theme .project-card-eng .card-desc { color: #ccc; }
+body.dark-theme .project-card-eng .card-progress-text { color: #ddd; }
+
+
+@media (max-width: 768px) {
+    .projects-section h1 { font-size: 2em; }
+    .projects-grid-eng {
+        grid-template-columns: 1fr;
+    }
+}
+/* --- Стили для кнопки "Подробнее" внутри карточки проекта --- */
+
+.project-card-eng .button_card {
+    /* Сбрасываем старые стили, если они были */
+    position: static;
+    transform: none;
+    
+    /* Добавляем новые, правильные стили */
+    align-self: flex-end; /* Кнопка прижимается к правому краю */
+    margin-top: auto; /* Занимает все доступное пространство сверху, прижимаясь к низу */
+    padding: 5px 10px;
+    border: 3px solid #000000;
+    box-shadow: 3px 3px 0 #000000;
+    font-weight: 750;
+    background: var(--primary-green); /* Зеленый цвет, как на главной */
+    transition: all 0.2s ease;
+    cursor: pointer;
+    font-family: 'Fira Mono', monospace;
+    font-size: 14px;
+    color: #000;
+}
+
+.project-card-eng .button_card:hover {
+  /* Эффект при наведении, как на главной */
+  transform: translate(1.5px, 1.5px);
+  box-shadow: 1.5px 1.5px 0 #000000;
+  background: #1ac2ff; /* Цвет при наведении */
+}
+
+.project-card-eng .button_card:active {
+  /* Эффект при нажатии */
+  transform: translate(3px, 3px);
+  box-shadow: 0 0 0 #000000;
+}
+
+/* --- Стили для темной темы --- */
+body.dark-theme .project-card-eng .button_card {
+    background: var(--primary-green);
+    color: #1a1a1a;
+    border-color: #000;
+    box-shadow: 3px 3px 0 #000;
+}
+
+body.dark-theme .project-card-eng .button_card:hover {
+    background: #a0c854; /* Цвет при наведении для темной темы */
+    box-shadow: 1.5px 1.5px 0 #000;
+}

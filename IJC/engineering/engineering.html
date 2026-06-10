@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Инженерные проекты — IJC</title>
+
+    <!-- Подключаем общие скрипты и стили -->
+    <script src="../template.js"></script>
+    <link rel="stylesheet" href="../Styles/reset.css">
+    <link rel="stylesheet" href="../Styles/variables.css">
+    <link rel="stylesheet" href="../Styles/header.css">
+    <link rel="stylesheet" href="../Styles/footer.css">
+    <link rel="stylesheet" href="../Styles/main.css">
+    <link rel="stylesheet" href="../Styles/SigInAccount.css">
+    
+    <!-- Стили конкретно для этой страницы (я переименовал его для ясности, но можете оставить engineering.css) -->
+    <link rel="stylesheet" href="engineering_styles.css">
+</head>
+<body>
+    <header id="header"></header>
+
+    <!-- Hero секция ПОЛНОСТЬЮ УДАЛЕНА -->
+
+    <!-- Секция со списком проектов -->
+    <main class="container">
+        <section id="projects-grid-container" class="projects-section">
+            <h1>Все инженерные проекты</h1>
+            
+            <!-- Фильтры -->
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">Все</button>
+                <button class="filter-btn" data-filter="robotics">Робототехника</button>
+                <button class="filter-btn" data-filter="energy">Энергетика</button>
+                <button class="filter-btn" data-filter="iot">IoT</button>
+                <button class="filter-btn" data-filter="3dprint">3D-печать</button>
+            </div>
+
+            <!-- Сетка с проектами -->
+            <div class="projects-grid-eng">
+                <!-- Проект 1 -->
+                <div class="project-card-eng" data-category="3dprint">
+                    <img src="../Projects/protez/protez.png" alt="3D-Протез">
+                    <div class="card-content">
+                        <h4>3D-Протез</h4>
+                        <p class="card-desc">Доступные и кастомизируемые протезы, напечатанные на 3D-принтере.</p>
+                        <div class="progress">
+                            <!-- ИЗМЕНЕНО: Добавлен data-width, начальная ширина 0 -->
+                            <div class="progress-bar" data-width="85%" style="width: 0;"></div>
+                        </div>
+                        <p class="card-progress-text">Собрано: <strong>170 000 ₽</strong> из 200 000 ₽</p>
+                        <button class="button_card">Подробнее</button>
+                    </div>
+                </div>
+
+                <!-- Проект 2 -->
+                <div class="project-card-eng" data-category="robotics">
+                    <img src="../Projects/DroneFarm/drone.png" alt="Агродрон">
+                    <div class="card-content">
+                        <h4>Агродрон</h4>
+                        <p class="card-desc">Беспилотник для мониторинга полей и точечного внесения удобрений.</p>
+                        <div class="progress">
+                            <div class="progress-bar" data-width="60%" style="width: 0;"></div>
+                        </div>
+                        <p class="card-progress-text">Собрано: <strong>300 000 ₽</strong> из 500 000 ₽</p>
+                        <button class="button_card">Подробнее</button>
+                    </div>
+                </div>
+                
+                <!-- Проект 3 -->
+                <div class="project-card-eng" data-category="energy">
+                    <img src="../Projects/GreenEnergy/greenenergy.png" alt="Зеленая Энергия">
+                    <div class="card-content">
+                        <h4>Портативный ветряк</h4>
+                        <p class="card-desc">Прототип компактного ветрогенератора для зарядки гаджетов в походе.</p>
+                        <div class="progress">
+                            <div class="progress-bar" data-width="95%" style="width: 0;"></div>
+                        </div>
+                        <p class="card-progress-text">Собрано: <strong>95 000 ₽</strong> из 100 000 ₽</p>
+                        <button class="button_card">Подробнее</button>
+                    </div>
+                </div>
+
+                <!-- Проект 4 -->
+                 <div class="project-card-eng" data-category="iot">
+                    <img src="../Projects/smarthome/smart_home.png" alt="Умный дом">
+                    <div class="card-content">
+                        <h4>Open Smart Home</h4>
+                        <p class="card-desc">Открытая платформа для создания умного дома на доступных компонентах.</p>
+                        <div class="progress">
+                            <div class="progress-bar" data-width="40%" style="width: 0;"></div>
+                        </div>
+                        <p class="card-progress-text">Собрано: <strong>80 000 ₽</strong> из 200 000 ₽</p>
+                        <button class="button_card">Подробнее</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer"></footer>
+
+    <!-- Подключение скриптов -->
+    <script>
+      const pathToRoot = "../";
+      document.addEventListener("DOMContentLoaded", () => {
+          loadHeader(pathToRoot);
+          loadFooter(pathToRoot);
+          loadModal();
+      });
+    </script>
+    <script src="../scripts/account/modalAuth.js"></script>
+    <script src="engineering_js.js"></script> <!-- Убедитесь, что имя файла верное -->
+</body>
+</html>

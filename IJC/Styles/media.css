@@ -1,0 +1,59 @@
+@media (max-width: 1200px) {
+    header {
+      padding: 0 30px;
+    }
+    .main-nav {
+      margin-left: 40px;
+      gap: 20px;
+    }
+    #publish-btn button {
+      margin-left: 50px;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    header {
+      flex-direction: column;
+      height: auto;
+      padding: 10px 20px;
+    }
+    .main-nav {
+      flex-direction: column;
+      margin-left: 0;
+      gap: 10px;
+    }
+    #publish-btn button {
+      margin: 10px 0;
+    }
+    .avatar {
+      width: 50px;
+      height: 50px;
+    }
+    .game-block {
+      width: 80%;
+      height: auto;
+    }
+    .image-block {
+      height: 150px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .logo span {
+      font-size: 20px;
+    }
+    .search-bar input[type="text"] {
+      font-size: 14px;
+      padding: 8px 10px;
+    }
+    .game-name,
+    .description,
+    .game-genres {
+      font-size: 10px;
+    }
+    .price-tag {
+      font-size: 12px;
+      width: 40px;
+    }
+  }
+  
