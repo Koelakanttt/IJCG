@@ -8,22 +8,18 @@ function loadHeader(pathToRoot) {
         <ul>
             <!-- Пункт с выпадающим меню "Проекты" -->
             <li class="dropdown">
-                <!-- Главная ссылка этого пункта может вести на общую страницу проектов или оставаться некликабельной -->
-                <a href="${pathToRoot}projects.html">Проекты</a>
+                <a href="${pathToRoot}Crowdfanding/Crowdfanding.html">Проекты</a>
                 <ul class="dropdown-menu">
-                    <!-- 
-                      ЗАМЕНИТЕ ПУТИ НА ВАШИ РЕАЛЬНЫЕ ССЫЛКИ!
-                      Я вернул ссылку на страницу игр, как в вашем примере.
-                      Остальные вам нужно будет прописать по аналогии.
-                    -->
-                    <li><a href="${pathToRoot}path-to/education.html">Образование</a></li>
+                    <li><a href="${pathToRoot}Crowdfanding/Crowdfanding.html?filter=education">Образование</a></li>
                     <li><a href="${pathToRoot}Games/All_games.html">Игры</a></li>
-                    <li><a href="${pathToRoot}path-to/documentalistic.html">Документалистика</a></li>
-                    <li><a href="${pathToRoot}path-to/podcasts.html">Подкасты</a></li>
-                    <li><a href="${pathToRoot}path-to/technologies.html">Технологии</a></li>
+                    <li><a href="${pathToRoot}Crowdfanding/Crowdfanding.html?filter=documentary">Документалистика</a></li>
+                    <li><a href="${pathToRoot}Crowdfanding/Crowdfanding.html?filter=podcasts">Подкасты</a></li>
+                    <li><a href="${pathToRoot}Crowdfanding/Crowdfanding.html?filter=technologies">Технологии</a></li>
                     <li><a href="${pathToRoot}engineering/engineering.html">Инженерия</a></li>
                 </ul>
             </li>
+
+            <li><a href="${pathToRoot}Jams/Jams.html">Джемы</a></li>
 
             <!-- Пункт с выпадающим меню "О Платформе" -->
             <li class="dropdown">
@@ -134,6 +130,3 @@ function loadModal(){
         `
         document.body.insertAdjacentHTML('beforeend', modalHTML);
 }
-
-
-

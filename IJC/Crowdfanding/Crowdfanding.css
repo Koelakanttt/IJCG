@@ -1,0 +1,297 @@
+/* --- Страница каталога проектов (Краудфандинг) --- */
+/* Стиль унифицирован с engineering_styles.css и organization.css */
+
+body {
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+.catalog-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px 60px;
+}
+
+/* Шапка каталога */
+.catalog-hero {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.catalog-hero h1 {
+    font-family: var(--font-DelaGothicOne);
+    font-size: 2.5em;
+    margin-bottom: 15px;
+    text-decoration: underline;
+    text-decoration-thickness: 3px;
+    text-decoration-color: var(--primary-green);
+    text-underline-offset: 8px;
+}
+
+.catalog-hero p {
+    font-family: var(--font-FiraMono);
+    max-width: 640px;
+    margin: 0 auto;
+    color: #555;
+}
+
+/* Фильтры — тот же паттерн, что на странице Инженерии */
+.project-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.filter-btn {
+    padding: 8px 20px;
+    font-family: var(--font-FiraMono);
+    font-weight: 700;
+    border: 3px solid #000;
+    background-color: #fff;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.filter-btn:hover {
+    background-color: #f0f0f0;
+}
+
+.filter-btn.active {
+    background-color: var(--primary-green);
+    color: #000;
+}
+
+/* Панель под фильтрами: счётчик + сортировка */
+.catalog-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+    font-family: var(--font-FiraMono);
+    font-size: 0.9em;
+}
+
+.projects-counter {
+    color: #555;
+}
+
+.sort-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.sort-label select {
+    font-family: var(--font-FiraMono);
+    font-weight: 700;
+    padding: 6px 10px;
+    border: 3px solid #000;
+    background: #fff;
+    cursor: pointer;
+}
+
+/* Сетка карточек */
+.catalog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.project-card {
+    border: 3px solid #000;
+    box-shadow: 6px 6px 0 #000;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    transition: all 0.2s ease;
+}
+
+.project-card:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 9px 9px 0 #000;
+}
+
+.project-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-bottom: 3px solid #000;
+    background: #e0e0e0;
+}
+
+.project-card .card-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    font-family: var(--font-FiraMono);
+}
+
+.project-card .card-category {
+    display: inline-block;
+    align-self: flex-start;
+    font-size: 0.72em;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 3px 10px;
+    margin-bottom: 12px;
+    border: 2px solid #000;
+    background: var(--primary-green);
+}
+
+.project-card h4 {
+    font-size: 1.2em;
+    margin: 0 0 10px;
+}
+
+.project-card .card-desc {
+    font-size: 0.9em;
+    color: #555;
+    flex-grow: 1;
+    margin-bottom: 20px;
+}
+
+.project-card .progress {
+    background: #e0e0e0;
+    border-radius: 6px;
+    height: 10px;
+    overflow: hidden;
+    margin-bottom: 5px;
+}
+
+.project-card .progress-bar {
+    background: var(--primary-green);
+    height: 100%;
+    width: 0;
+    transition: width 1.5s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.project-card .card-progress-text {
+    font-size: 0.8em;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.project-card .button_card {
+    align-self: flex-end;
+    padding: 8px 20px;
+    font-family: var(--font-FiraMono);
+    font-weight: 700;
+    border: 3px solid #000;
+    background: var(--primary-green);
+    cursor: pointer;
+    box-shadow: 3px 3px 0 #000;
+    transition: all 0.15s ease;
+}
+
+.project-card .button_card:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 5px 5px 0 #000;
+}
+
+.project-card .button_card:active {
+    transform: translate(1px, 1px);
+    box-shadow: 1px 1px 0 #000;
+}
+
+/* CTA внизу */
+.catalog-cta {
+    margin-top: 70px;
+    text-align: center;
+    border: 3px solid #000;
+    box-shadow: 6px 6px 0 #000;
+    background: #fff;
+    padding: 45px 30px;
+    font-family: var(--font-FiraMono);
+}
+
+.catalog-cta h2 {
+    font-family: var(--font-DelaGothicOne);
+    margin-bottom: 12px;
+}
+
+.catalog-cta p {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 12px 34px;
+    font-family: var(--font-FiraMono);
+    font-weight: 700;
+    text-decoration: none;
+    color: #000;
+    border: 3px solid #000;
+    background: var(--primary-green);
+    box-shadow: 4px 4px 0 #000;
+    transition: all 0.15s ease;
+}
+
+.cta-button:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0 #000;
+}
+
+/* Пустой результат фильтра */
+.catalog-empty {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: #888;
+    font-family: var(--font-FiraMono);
+    padding: 40px 0;
+}
+
+/* Тёмная тема (как на других страницах) */
+body.dark-theme .filter-btn,
+body.dark-theme .sort-label select {
+    background-color: #333;
+    color: #e0e0e0;
+    border-color: #555;
+}
+
+body.dark-theme .filter-btn.active {
+    background-color: var(--primary-green);
+    color: #000;
+    border-color: #000;
+}
+
+body.dark-theme .project-card,
+body.dark-theme .catalog-cta {
+    background: #2c2c2c;
+    border-color: #555;
+    box-shadow: 6px 6px 0 #111;
+}
+
+body.dark-theme .project-card h4,
+body.dark-theme .catalog-cta h2 {
+    color: #fff;
+}
+
+body.dark-theme .project-card .card-desc,
+body.dark-theme .catalog-hero p,
+body.dark-theme .catalog-cta p {
+    color: #b0b0b0;
+}
+
+body.dark-theme .project-card .card-progress-text {
+    color: #ccc;
+}
+
+/* Адаптив */
+@media (max-width: 600px) {
+    .catalog-hero h1 {
+        font-size: 1.7em;
+    }
+
+    .catalog-toolbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
